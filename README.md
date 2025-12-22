@@ -1,5 +1,5 @@
 # ps2dev-bmp2c
-## Dreamtime's Playstation 2 Programming Tutorials - BMP2C Utility
+**Dreamtime's Playstation 2 Programming Tutorials - BMP2C Utility**
 
 http://ps2dev.substack.com/ps2dev-bmp2c
 
